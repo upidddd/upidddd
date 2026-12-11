@@ -3,7 +3,7 @@
   <img alt="upid28" src="assets/upid28-light.svg" width="300">
 </picture>
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/GNU-A42E2B?style=plastic&logo=gnu&logoColor=white" alt="GNU">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/GNU-A42E2B?style=plastic&logo=gnu&logoColor=white" alt="GNU"> <img src="https://img.shields.io/badge/FreeBSD-AB2B28?style=plastic&logo=freebsd&logoColor=white" alt="FreeBSD"> <img src="https://img.shields.io/badge/OpenBSD-F2CA30?style=plastic&logo=openbsd&logoColor=black" alt="OpenBSD">
 
 I write small programs for Linux and Windows and publish them as free software.
 
