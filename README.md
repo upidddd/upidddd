@@ -29,3 +29,5 @@ I support the free software philosophy of Richard Stallman and the Free Software
 <img src="https://img.shields.io/badge/runit-6A3D9A?style=plastic" alt="runit"> <img src="https://img.shields.io/badge/s6-1F78B4?style=plastic" alt="s6"> <img src="https://img.shields.io/badge/66-00897B?style=plastic" alt="66"> <img src="https://img.shields.io/badge/OpenRC-E8710A?style=plastic" alt="OpenRC">
 
 *Bug reports, questions and changes are welcome.*
+
+<a href="https://discord.gg/2tMUPMvq5b"><img src="https://img.shields.io/badge/Discord-5865F2?style=plastic&logo=discord&logoColor=white" alt="Discord"></a>
