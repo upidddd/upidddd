@@ -3,6 +3,8 @@
   <img alt="upid28" src="assets/upid28-light.svg" width="300">
 </picture>
 
+<img alt="Linux" src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white">
+
 I write small programs for Linux and Windows and publish them as free software.
 
 ### What I stand for
