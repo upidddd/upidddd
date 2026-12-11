@@ -3,7 +3,7 @@
   <img alt="upid28" src="assets/upid28-light.svg" width="300">
 </picture>
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black" alt="Linux">
 
 I write small programs for Linux and Windows and publish them as free software.
 
