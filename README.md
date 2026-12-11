@@ -4,6 +4,7 @@
 </picture>
 
 <img src="https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/GNU-A42E2B?style=plastic&logo=gnu&logoColor=white" alt="GNU">
 
 I write small programs for Linux and Windows and publish them as free software.
 
